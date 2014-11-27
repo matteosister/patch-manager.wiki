@@ -7,8 +7,6 @@ The **patch method** is often misunderstood. This library tries to fix a standar
 For example:
 
 **PATCH /users/1**
-
-*request body*
 ``` json
 { "op": "data", "field": "username", "value": "new username" }
 ```
@@ -16,8 +14,6 @@ For example:
 or even:
 
 **PATCH /books/1**
-
-*request body*
 ``` json
 [
   { "op": "data", "field": "title", "value": "1986" },
