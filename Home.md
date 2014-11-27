@@ -17,7 +17,7 @@ or even:
 ``` json
 [
   { "op": "data", "field": "title", "value": "1986" },
-  { "op": "data", "field": "author", "value": "George Orwell" }
+  { "op": "publish" }
 ]
 ```
 
