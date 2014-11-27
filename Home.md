@@ -8,6 +8,7 @@ For example:
 
 **PATCH /users/1**
 
+*request body*
 ``` json
 { "op": "data", "field": "username", "value": "new username" }
 ```
@@ -16,6 +17,7 @@ or even:
 
 **PATCH /books/1**
 
+*request body*
 ``` json
 [
   { "op": "data", "field": "title", "value": "1986" },
