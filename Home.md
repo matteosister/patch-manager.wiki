@@ -8,7 +8,7 @@ For example:
 
 **PATCH /users/1**
 ``` json
-{ "op": "data", "field": "username", "value": "new username" }
+{ "op": "data", "property": "username", "value": "new username" }
 ```
 
 or even:
@@ -16,7 +16,7 @@ or even:
 **PATCH /books/1**
 ``` json
 [
-  { "op": "data", "field": "title", "value": "1986" },
+  { "op": "data", "property": "title", "value": "1986" },
   { "op": "publish" }
 ]
 ```
