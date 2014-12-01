@@ -11,13 +11,22 @@ For example:
 { "op": "data", "property": "username", "value": "new username" }
 ```
 
-or even:
+or:
 
 **PATCH /books/1**
 ``` json
 [
   { "op": "data", "property": "title", "value": "1986" },
   { "op": "publish" }
+]
+```
+
+or even patch an entire collection:
+
+**PATCH /books**
+``` json
+[
+  { "op": "set_as_read" }
 ]
 ```
 
