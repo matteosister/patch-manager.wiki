@@ -25,9 +25,7 @@ or even patch an entire collection:
 
 **PATCH /books**
 ``` json
-[
-  { "op": "set_as_read" }
-]
+{ "op": "set_as_read" }
 ```
 
 how expressive! Now some insight...
