@@ -1,5 +1,3 @@
-## Data Handler
-
 ```
 [
   {"op": "data", "property": "property1", "value": "new value"},
