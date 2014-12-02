@@ -38,7 +38,9 @@ class Subject implements \PatchManager\Patchable
 
 // Here we create a patch manager instance
 $operations = new Operations();
-$operations->setRequestBody('{"op": "data", "property": "a", "value": 2}');
+$operations->setRequestBody(
+  '{"op": "data", "property": "a", "value": 2}'
+);
 $operationMatcher = new OperationMatcher($operations);
 $dataHandler = new DataHandler();
 $dataHandler->useMagicCall(false);
