@@ -1,0 +1,37 @@
+The library is a small layer of abstraction to handle patch operations.
+The actors are two:
+
+- The subject (or the subjects)
+- the operations
+
+The subject (or the subjects) are defined by a **restful resource**. So it is normally deducted by the uri.
+
+The operations are the core business of the patch manager, and are normally passed inside a **request body** content.
+
+The format is json. Maybe in the future some other formats could be added.
+
+_for example..._
+
+```
+PATCH /users/1
+{ "op": "promote" }
+```
+Executes a **promote** operation on the user identified by **id 1**
+
+
+```
+PATCH /articles
+{ "op": "tag", tags: ["php", "open source"] }
+```
+
+Executes a **tag** operation on **all** the articles. In this case we are passing a **tags** parameter.
+
+The scope of this library is to define this operations, validate them, and execute them in a clean and elegant way.
+
+Every operation needs an handler (a php object) to manage the tranformations to be done on the subject/s.
+
+These are the handlers bundled with the library:
+
+- data
+- data (with doctrine)
+- state machine
