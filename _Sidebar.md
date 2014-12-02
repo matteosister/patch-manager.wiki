@@ -1,6 +1,6 @@
 **Patch Manager**
 
-[[Introduction]]
+[Introduction](Home)
 
 [[How it works]]
 
