@@ -1,3 +1,5 @@
+[[Next (Data Handler) ►|data-handler]]
+
 The library is a small layer of abstraction to handle patch operations.
 The actors are two:
 
@@ -35,3 +37,5 @@ These are the handlers bundled with the library:
 - [data](Data-Handler)
 - data (with doctrine)
 - state machine
+
+[[Next (Data Handler) ►|data-handler]]
