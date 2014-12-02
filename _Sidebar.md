@@ -1,7 +1,9 @@
+**Patch Manager**
+
 - [Patch Manager](https://github.com/matteosister/patch-manager/wiki)
 - [How it works](https://github.com/matteosister/patch-manager/wiki/How-it-works)
 
-###Handlers
+**Handlers**
 - [Data Handler](https://github.com/matteosister/patch-manager/wiki/Data-Handler)
 
-###Symfony2
+**Symfony Bundle**
