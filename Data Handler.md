@@ -12,3 +12,51 @@ By default the component uses setters and direct property access to do its job. 
 You can configure the handler to also try magic methods by calling *useMagicCall(true)* on the data handler
 
 See the [data handler example](https://github.com/matteosister/patch-manager/blob/dev/examples/data_handler.php) for reference
+
+``` php
+
+use PatchManager\Request\Operations;
+use PatchManager\OperationMatcher;
+use PatchManager\Handler\DataHandler;
+use PatchManager\PatchManager;
+
+// Test subject
+class Subject implements \PatchManager\Patchable
+{
+    private $a = 1;
+
+    public function setA($a)
+    {
+        $this->a = $a;
+    }
+
+    public function getA()
+    {
+        return $this->a;
+    }
+}
+
+// Here we create a patch manager instance
+$operations = new Operations();
+$operations->setRequestBody('{"op": "data", "property": "a", "value": 2}');
+$operationMatcher = new OperationMatcher($operations);
+$dataHandler = new DataHandler();
+$dataHandler->useMagicCall(false);
+$operationMatcher->addHandler($dataHandler);
+$pm = new PatchManager($operationMatcher);
+
+// and we do the test
+$subject = new Subject();
+echo sprintf("value of 'a' property: %s\n", $subject->getA());
+echo "Patch manager operation\n";
+$pm->handle($subject);
+echo sprintf("value of 'a' property: %s\n", $subject->getA());
+```
+
+The output is:
+
+```
+value of 'a' property: 1
+Patch manager operation
+value of 'a' property: 2
+```
