@@ -1,4 +1,4 @@
-```
+``` json
 [
   {"op": "data", "property": "property1", "value": "new value"},
   {"op":"data", "property": "relation.property2", "value": "new value 2"}
