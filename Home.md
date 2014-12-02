@@ -1,3 +1,5 @@
+[[Next (How it works) ►|How it works]]
+
 This library is inspired by a blog post by William Durand. [Head over to his blog](http://williamdurand.fr/2014/02/14/please-do-not-patch-like-an-idiot/) to read the long story...
 
 **TL;DR**
