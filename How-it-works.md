@@ -32,6 +32,6 @@ Every operation needs an handler (a php object) to manage the tranformations to 
 
 These are the handlers bundled with the library:
 
-- data
+- [data](Data Handler)
 - data (with doctrine)
 - state machine
