@@ -31,3 +31,5 @@ or even patch an entire collection:
 ```
 
 how expressive! Now some insight...
+
+[[Next (How it works) ►|How it works]]
