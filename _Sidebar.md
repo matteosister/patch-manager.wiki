@@ -1,0 +1,4 @@
+- [Patch Manager](https://github.com/matteosister/patch-manager/wiki)
+- [How it works](https://github.com/matteosister/patch-manager/wiki/How-it-works)
+- Handlers
+  - [Data Handler](https://github.com/matteosister/patch-manager/wiki/Handlers#data-handler)
