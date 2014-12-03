@@ -1,0 +1,1 @@
+The doctrine data handler is just an enhanced version of the [[Data Handler]] that you should use when your subject objects are doctrine entities.
