@@ -39,12 +39,8 @@ The operation could be easily concatenated in a json array
 ```
 The scope of this library is to define this operations, validate them, and execute them in a clean and elegant way.
 
+Also, it gives an easy point of extension to add your custom operations.
+
 Every operation needs an handler (a php object) to manage the tranformations to be done on the subject/s.
-
-These are the handlers bundled with the library:
-
-- [data](Data-Handler)
-- data (with doctrine)
-- state machine
 
 [[Next (Data Handler) ►|data-handler]]
