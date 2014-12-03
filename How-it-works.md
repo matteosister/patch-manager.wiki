@@ -42,6 +42,8 @@ The operation could be easily concatenated in a json array
 > of extension to add custom operations. Also, it gives a meaning to that "operations" on data that 
 > normally do not fit really well in an api design.
 
+The **subject** is just any php instance. The only mandatory requirement is to implement the **Patchable interface**
+
 Every operation needs an handler (a PHP Object) to manage the tranformations to be done on the subject/s.
 
 [[Next (Data Handler) ►|data-handler]]
