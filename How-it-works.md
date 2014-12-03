@@ -39,8 +39,8 @@ The operation could be easily concatenated in a json array
 ```
 
 > The scope of this library is to define these operations and validate them. It gives an easy point 
-> of extension to add custom operations. Also it gives a meaning to that "operations" on data that 
-> normally do not fit really well in an api design
+> of extension to add custom operations. Also, it gives a meaning to that "operations" on data that 
+> normally do not fit really well in an api design.
 
 Every operation needs an handler (a PHP Object) to manage the tranformations to be done on the subject/s.
 
