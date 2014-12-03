@@ -27,6 +27,16 @@ Executes a **promote** operation on the user identified by **id 1**
 
 Executes a **tag** operation on **all** the articles. In this case we are passing a **tags** parameter.
 
+The operation could be easily concatenated in a json array
+
+**PATCH /books**
+``` json
+[
+  { "op": "data", "property": "in_stock", "value": true },
+  { "op": "update_qty", "value": 10 },
+  { "op": "start_selling" }
+]
+```
 The scope of this library is to define this operations, validate them, and execute them in a clean and elegant way.
 
 Every operation needs an handler (a php object) to manage the tranformations to be done on the subject/s.
