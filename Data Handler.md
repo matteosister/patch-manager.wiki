@@ -20,7 +20,6 @@ You can configure the handler to also try magic methods by calling *useMagicCall
 See the [data handler example](https://github.com/matteosister/patch-manager/blob/dev/examples/data_handler.php) for reference
 
 ``` php
-
 use PatchManager\Request\Operations;
 use PatchManager\OperationMatcher;
 use PatchManager\Handler\DataHandler;
