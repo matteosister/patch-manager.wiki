@@ -14,16 +14,15 @@ The format is json. Maybe in the future some other formats could be added.
 
 _for example..._
 
-```
-PATCH /users/1
+**PATCH /users/1**
+``` json
 { "op": "promote" }
 ```
 Executes a **promote** operation on the user identified by **id 1**
 
-
-```
-PATCH /articles
-{ "op": "tag", tags: ["php", "open source"] }
+**PATCH /articles**
+``` json
+{ "op": "tag", "tags": ["php", "open source"] }
 ```
 
 Executes a **tag** operation on **all** the articles. In this case we are passing a **tags** parameter.
