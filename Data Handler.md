@@ -1,3 +1,5 @@
+[[Next (Data Handler for doctrine) ►|Data-Handler-for-Doctrine]]
+
 ``` json
 [
   {"op": "data", "property": "property1", "value": "new value"},
@@ -62,3 +64,5 @@ value of 'a' property: 1
 Patch manager operation
 value of 'a' property: 2
 ```
+
+[[Next (Data Handler for doctrine) ►|Data-Handler-for-Doctrine]]
