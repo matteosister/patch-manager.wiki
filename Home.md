@@ -4,7 +4,7 @@ This library is inspired by a blog post by William Durand. [Head over to his blo
 
 **TL;DR**
 
-The **patch method** is often misunderstood. This library tries to fix a standard to handle patch operations.
+The **patch method** is often misunderstood, and not used very often. This library tries to fix a standard to handle patch operations.
 
 For example:
 
