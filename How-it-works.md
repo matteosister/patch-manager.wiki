@@ -6,7 +6,7 @@ The actors are two:
 - The subject (or the subjects)
 - the operations
 
-The **subject** (or the subjects) are defined by a **restful resource**. So it is normally deducted by the uri. It's just a php instance, or a collection of instances. The only mandatory requirement is that they should implement the *Patchable interface*
+The **subject** (or the subjects) are defined by a **restful resource**. So it is normally deducted by the uri. It's just a php instance, or a collection of instances. The only mandatory requirement is that they should implement the *Patchable* interface
 
 The operations are the core business of the patch manager, and are normally passed inside a **request body** content.
 
