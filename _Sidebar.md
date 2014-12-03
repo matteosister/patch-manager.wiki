@@ -8,6 +8,6 @@
 
 [Data Handler](https://github.com/matteosister/patch-manager/wiki/Data-Handler)
 
-[Data Handler for Doctrine](https://github.com/matteosister/patch-manager/wiki/Doctrine-Data-Handler)
+[Data Handler for Doctrine](https://github.com/matteosister/patch-manager/wiki/Data-Handler-for-Doctrine)
 
 **Symfony Bundle**
