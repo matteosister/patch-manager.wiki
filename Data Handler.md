@@ -1,10 +1,13 @@
 [[Next (Data Handler for doctrine) ►|Data-Handler-for-Doctrine]]
 
 The [Data Handler](https://github.com/matteosister/patch-manager/blob/dev/src/PatchManager/Handler/DataHandler.php) is used simply to change the value of a property
+
+**PATCH /books/1**
 ``` json
 [
-  {"op": "data", "property": "property1", "value": "new value"},
-  {"op":"data", "property": "relation.property2", "value": "new value 2"}
+  {"op": "data", "property": "title", "value": "1984"},
+  {"op": "data", "property": "author.first_name", "value": "George"},
+  {"op": "data", "property": "author.last_name", "value": "Orwell"}
 ]
 ```
 
