@@ -37,10 +37,11 @@ The operation could be easily concatenated in a json array
   { "op": "start_selling" }
 ]
 ```
-The scope of this library is to define this operations, validate them, and execute them in a clean and elegant way.
 
-Also, it gives an easy point of extension to add your custom operations.
+> The scope of this library is to define these operations and validate them. It gives an easy point 
+> of extension to add custom operations. Also it gives a meaning to that "operations" on data that 
+> normally do not fit really well in an api design
 
-Every operation needs an handler (a php object) to manage the tranformations to be done on the subject/s.
+Every operation needs an handler (a PHP Object) to manage the tranformations to be done on the subject/s.
 
 [[Next (Data Handler) ►|data-handler]]
