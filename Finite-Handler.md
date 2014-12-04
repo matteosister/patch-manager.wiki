@@ -1,3 +1,5 @@
+[[Next (Events) ►|Events]]
+
 The [Finite Handler](https://github.com/matteosister/patch-manager/blob/dev/src/PatchManager/Handler/FiniteHandler.php) handles state machine transitions on your objects.
 
 **PATCH /users/1**
@@ -16,3 +18,4 @@ Check the finite documentation to better understand what the finite library is a
     }
 }
 ```
+[[Next (Events) ►|Events]]
