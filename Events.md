@@ -23,5 +23,5 @@ By now only the Symfony **EventDispatcherInterface** is supported.
 
 So you can register your listener classes on these events and do more business logic not related to the patch operation itself. Some example could be:
 
-- fire some kind of queue system (like rabbitmq) after changing a property that requires off-request work.
-- send a confirmation email after updating the user email
+- fire some kind of queue system (like rabbitmq) after changing a property that requires **off-request work**
+- **send a confirmation email** after updating the user email
