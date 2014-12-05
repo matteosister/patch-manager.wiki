@@ -1,3 +1,5 @@
+[[Next (Implement your own handler) ►|Implement your own handler]]
+
 If you pass an instance of EventDispatcherInterface to the setEventDispatcherInterface() method you can start **listen for events**
 
 Suppose that you have an operation named *upgrade*. 
@@ -25,3 +27,5 @@ So you can register your listener classes on these events and do more business l
 
 - fire some kind of queue system (like rabbitmq) after changing a property that requires **off-request work**
 - **send a confirmation email** after updating the user email
+
+[[Next (Implement your own handler) ►|Implement your own handler]]
