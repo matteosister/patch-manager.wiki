@@ -1,3 +1,5 @@
+[[Next (Bundle Configuration) ►|Bundle Configuration]]
+
 To install the Symfony Bundle just require the library with composer
 
 ``` json
@@ -16,3 +18,5 @@ public function registerBundles() {
     $bundles[] = new PatchManager\Bundle\PatchManagerBundle();
 }
 ```
+
+[[Next (Bundle Configuration) ►|Bundle Configuration]]
