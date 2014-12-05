@@ -1,3 +1,5 @@
+[[Next (Register your own handlers) ►|Register your own handlers]]
+
 The Symfony bundle inside this library is just a thin layer of php code that:
 
 - register the patch manager as a service in the dependency injection container
@@ -27,3 +29,4 @@ patch_manager:
         # activate the finite state machine handler {"op": "sm", ...}
         state_machine: ~
 ```
+[[Next (Register your own handlers) ►|Register your own handlers]]
