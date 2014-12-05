@@ -6,10 +6,10 @@ Then register it as a service in the container, adding the **patch_manager.handl
 
 ``` xml
 <services>
-    <service id="cypress.test_bundle.patch_manager.my_custom_handler"
-             class="Cypress\TestBundle\PatchManager\MyCustomHandler">
-        <tag name="patch_manager.handler" />
-    </service>
+  <service id="cypress.test_bundle.patch_manager.my_custom_handler"
+      class="Cypress\TestBundle\PatchManager\MyCustomHandler">
+    <tag name="patch_manager.handler" />
+  </service>
 </services>
 ```
 
