@@ -11,3 +11,4 @@
 **Symfony Bundle**  
 [Installation](Symfony-Bundle-installation)  
 [[Bundle Configuration]]
+[[Register your own handlers]]
