@@ -7,5 +7,5 @@
 [[Finite Handler]]  
 [[Events]]  
 
-**Symfony Bundle**
-Install
+**Symfony Bundle**  
+[Installation](Symfony-Bundle-installation)  
