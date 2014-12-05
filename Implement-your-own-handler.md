@@ -38,7 +38,7 @@ interface PatchOperationHandler
 
 **handle** is the method that gets called when an operation is matched. It receives the subject (a Patchable interface) and an instance of [OperationData](https://github.com/matteosister/patch-manager/blob/dev/src/PatchManager/OperationData.php)
 
-**getName** will be the operation name
+**getName** should return the operation name
 
 **configureOptions** receives an OptionResolver interface to define what parameters should or could be passed along with the operation name. The "op" key is validated by the library. See the [Data Handler](https://github.com/matteosister/patch-manager/blob/dev/src/PatchManager/Handler/DataHandler.php#L53-L56) and the [FiniteHandler](https://github.com/matteosister/patch-manager/blob/dev/src/PatchManager/Handler/FiniteHandler.php#L56-L62) for reference. Also have a look to the [Option Resolver Component](http://symfony.com/doc/current/components/options_resolver.html) docs.
 
