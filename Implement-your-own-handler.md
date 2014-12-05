@@ -40,4 +40,17 @@ interface PatchOperationHandler
 
 **getName** will be the operation name
 
-**configureOptions** receives an OptionResolver interface to define what parameters should or could be passed along with the operation name. The "op" key is validated by the library. See the [Data Handler](https://github.com/matteosister/patch-manager/blob/dev/src/PatchManager/Handler/DataHandler.php#L53-L56) and the [FiniteHandler](https://github.com/matteosister/patch-manager/blob/dev/src/PatchManager/Handler/FiniteHandler.php#L56-L62) for reference. Also have a look to the [Option Resolver Component](http://symfony.com/doc/current/components/options_resolver.html) docs
+**configureOptions** receives an OptionResolver interface to define what parameters should or could be passed along with the operation name. The "op" key is validated by the library. See the [Data Handler](https://github.com/matteosister/patch-manager/blob/dev/src/PatchManager/Handler/DataHandler.php#L53-L56) and the [FiniteHandler](https://github.com/matteosister/patch-manager/blob/dev/src/PatchManager/Handler/FiniteHandler.php#L56-L62) for reference. Also have a look to the [Option Resolver Component](http://symfony.com/doc/current/components/options_resolver.html) docs.
+
+Then just add the handler to the instance of OperationMatcher while constructing the PatchManager instance:
+
+``` php
+$operations = new Operations();
+$operations->setRequestBody(
+  '{"op": "data", "property": "a", "value": 2}'
+);
+$operationMatcher = new OperationMatcher($operations);
+$myCustomHandler = new MyCustomHandlerHandler(); # this line
+$operationMatcher->addHandler($myCustomHandler); # and this one adds your handler
+$pm = new PatchManager($operationMatcher);
+```
