@@ -1,6 +1,8 @@
-to register your own handlers just follow [[Implement your own handler]] guide.
+To use your own handlers you just need to register your handler in the container.
 
-Then register your class a service in the container, and add the **patch_manager.handler** tag
+Create the class by following the [[Implement your own handler]] guide.
+
+Then register your class as a service in the container, adding the **patch_manager.handler** tag
 
 ``` xml
 <services>
