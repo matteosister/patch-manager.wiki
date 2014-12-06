@@ -1,3 +1,5 @@
+[[Next (Register your own handlers) ►|Register your own handlers]]
+
 Here is an example Symfony controller (with [FOSRestBundle](https://github.com/FriendsOfSymfony/FOSRest))
 
 ``` php
@@ -35,3 +37,5 @@ And here is the relative request:
 Here we are setting the property owned to true and executing a custom "set_as_read" operation on a collection of books.
 
 The patch manager is responsible only for the operation handling. No magic at all. It's up to you fetching the objects from your data layer (doctrine or not, db or not) and then persist it after the patch operation. The Patch Manager operates only at the object level.
+
+[[Next (Register your own handlers) ►|Register your own handlers]]
