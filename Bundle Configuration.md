@@ -11,7 +11,7 @@ If you are ok with the default values **you can completely omit this**. Here is 
 ``` yaml
 patch_manager:
     # creates an alias for the service. If you omit this
-    # the service will be named patch_manager
+    # the service will be named patch_manager anyway
     alias: patch_manager 
     # wire the patch manager to the symfony event dispatcher
     dispatch_events: true
