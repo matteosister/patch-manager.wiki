@@ -10,15 +10,19 @@ If you are ok with the default values **you can completely omit this**. Here is 
 
 ``` yaml
 patch_manager:
-    # creates an alias for the service. If you omit this the service will be named patch_manager
+    # creates an alias for the service. If you omit this
+    # the service will be named patch_manager
     alias: patch_manager 
     # wire the patch manager to the symfony event dispatcher
     dispatch_events: true
-    # with strict mode on the patch manager will trigger an error if no handler is found
+    # with strict mode on the patch manager will trigger 
+    # an error if no handler is found
     strict_mode: false
-    # you can completely omit this, if you are ok with the defaults
+    # you can completely omit this
+    # if you are ok with the defaults
     handlers:
-        # activate the data handler {"op": "data", ...}
+        # activate the data handler 
+        # {"op": "data", ...}
         data:
             #magic calls on property accessor
             magic_call: false
@@ -26,7 +30,8 @@ patch_manager:
             doctrine: true
             # entity manager name
             entity_manager: default
-        # activate the finite state machine handler {"op": "sm", ...}
+        # activate the finite state machine handler
+        # {"op": "sm", ...}
         state_machine: ~
 ```
 [[Next (Use it in a controller) ►|Use-it-in-a-Symfony-controller]]
