@@ -1,4 +1,4 @@
-[[Next (Register your own handlers) ►|Register your own handlers]]
+[[Next (Use it in a controller) ►|Use-it-in-a-Symfony-controller]]
 
 The Symfony bundle inside this library is just a thin layer of php code that:
 
@@ -29,4 +29,4 @@ patch_manager:
         # activate the finite state machine handler {"op": "sm", ...}
         state_machine: ~
 ```
-[[Next (Register your own handlers) ►|Register your own handlers]]
+[[Next (Use it in a controller) ►|Use-it-in-a-Symfony-controller]]
