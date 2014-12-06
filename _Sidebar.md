@@ -11,5 +11,5 @@
 **Symfony Bundle**  
 [Installation](Symfony-Bundle-installation)  
 [[Bundle Configuration]]  
-[[Use it in a Symfony controller]]
+[[Use it in a Symfony controller]]  
 [[Register your own handlers]]
