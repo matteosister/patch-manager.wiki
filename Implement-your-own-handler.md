@@ -1,3 +1,5 @@
+[[Next (Symfony Bundle) ►|Symfony-Bundle-installation]]
+
 Implementing your own handler is really easy.
 
 All you have to do is create a PHP object and implement the **PatchOperationHandler** interface.
@@ -68,3 +70,5 @@ $myCustomHandler = new MyCustomHandlerHandler(); # this line
 $operationMatcher->addHandler($myCustomHandler); # and this one adds your handler
 $pm = new PatchManager($operationMatcher);
 ```
+
+[[Next (Symfony Bundle) ►|Symfony-Bundle-installation]]
